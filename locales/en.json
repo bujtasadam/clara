@@ -1,0 +1,11 @@
+{
+  "langCode": "EN",
+  "hudTooltip": "Drag to move | Visible / Total messages",
+  "btnMinusTitle": "Show fewer messages",
+  "btnPlusTitle": "Restore older messages",
+  "btnResetTitle": "Reset to 2 messages",
+  "btnLangTitle": "Switch language (EN / HU)",
+  "versionTitle": "Current version (from README.md)",
+  "versionOffline": "offline"
+}
+

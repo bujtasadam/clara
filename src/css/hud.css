@@ -1,0 +1,72 @@
+div[data-container-id="main-col"] {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 600px;
+}
+
+#clara-hud {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(24, 24, 28, 0.75);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #f1f3f4;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+  opacity: 0.45;
+  transition: opacity 0.2s ease;
+  user-select: none;
+  touch-action: none;
+  cursor: grab;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+}
+
+#clara-hud:hover {
+  opacity: 1;
+}
+
+#clara-hud button {
+  background: rgba(255, 255, 255, 0.14);
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  font-weight: bold;
+  line-height: 22px;
+  padding: 0;
+  display: grid;
+  place-items: center;
+}
+
+#clara-hud button:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+#clara-hud #clara-btn-lang {
+  border-radius: 999px;
+  width: auto;
+  padding: 0 7px;
+  font-size: 10px;
+  letter-spacing: 0.5px;
+}
+
+#clara-keep-val {
+  min-width: 48px;
+  text-align: center;
+}
+
+#clara-version {
+  font-size: 10px;
+  opacity: 0.65;
+  padding-left: 4px;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+}
+
